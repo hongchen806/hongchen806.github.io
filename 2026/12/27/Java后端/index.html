@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="zh-CN" theme-mode="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Java后端 | 洪尘の资料库</title><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="preload" as="font" crossorigin="anonymous" href="/font/Bender.ttf"><link rel="preload" as="font" crossorigin="anonymous" href="/font/BenderLight.woff2"><link rel="preload" as="font" crossorigin="anonymous" href="/font/JetBrainsMono-Regular.woff2"><link rel="stylesheet" href="/css/arknights.css"><style>@font-face {
+  font-family: Bender;
+  src: local('Bender'), url("/font/Bender.ttf"), url("/font/Bender.otf");
+}
+@font-face {
+  font-family: BenderLight;
+  src: local('BenderLight'), url("/font/BenderLight.ttf");
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: local('JetBrains Mono'), url('/font/JetBrainsMono-Regular.woff2') format('woff2');
+}
+</style><meta name="page-config" content="{&quot;code_fold&quot;:null}"><script class="pjax-js">var config = {"root":"/","code_fold":15,"search":{"preload":true,"activeHolder":"键入以继续","blurHolder":"数据检索","noResult":"无 $0 相关数据"},"code":{"codeInfo":"$0 - $1 行","copy":"复制"}};
+var page_config = {
+  code_fold: null
+};
+function updatePageConfig() {
+  var newPageConfig = document.querySelector('meta[name="page-config"]');
+  if (newPageConfig) {
+    page_config = JSON.parse(newPageConfig.content);
+  }
+}
+document.addEventListener('pjax:complete', function() { updatePageConfig(); });
+updatePageConfig();</script><link type="text/css" rel="stylesheet" href="/lib/encrypt/hbe.style.css"><script src="//unpkg.com/mermaid@10.5.0/dist/mermaid.min.js"></script><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lightgallery.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-zoom.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-thumbnail.css"><link type="text/css" rel="stylesheet" href="/lib/fontawesome/css/all.min.css"><style defer src="/css/custom.css"></style><link rel="stylesheet" href="/css/custom.css"><style defer src="/css/right-menu.css"></style><link rel="stylesheet" href="/css/right-menu.css"><script>if (window.localStorage.getItem('theme-mode') === 'light')
+ document.documentElement.setAttribute('theme-mode', 'light')
+if (window.localStorage.getItem('theme-mode') === 'dark')
+ document.documentElement.setAttribute('theme-mode', 'dark')</script><style>@font-face {
+ font-family: BenderLight;
+ src: local('Bender'), url("/font/BenderLight.woff2") format('woff2');
+}
+@font-face {
+ font-family: 'JetBrains Mono';
+ src: local('JetBrains Mono'), url('/font/JetBrainsMono-Regular.woff2') format('woff2');
+}</style><style>:root {
+ --dark-background: url('/img/d.jpg');
+ --light-background: url('/img/y.jpg');
+ --theme-encrypt-confirm: '确认'
+}</style><script defer src="/js/arknights.js"></script><script defer src="/js/search.js"></script><script defer src="https://vercount.one/js"></script><script defer type="module">import mermaid from '//unpkg.com/mermaid@10.5.0/dist/mermaid.esm.mjs';
+window.mermaid = mermaid;
+code.paintMermaid();
+</script><script async src="//unpkg.com/lightgallery@2.7.1/lightgallery.min.js"></script><script async src="//unpkg.com/lightgallery@2.7.1/plugins/zoom/lg-zoom.min.js"></script><script async src="//unpkg.com/lightgallery@2.7.1/plugins/thumbnail/lg-thumbnail.min.js"></script><script async src="/lib/encrypt/hbe.js"></script><script async src="/js/pjax.js"></script><script class="pjax-js">reset= () => {document.querySelector('.lg-container')?.remove()
+lightGallery(document.getElementById('post-bg'), {
+  plugins: [lgZoom,lgThumbnail],
+  selector: '.item-img'})}</script><script>window.addEventListener("load",() => {pjax = new Pjax({
+ cacheBust: false,
+ selectors: ['title','article','#aside-block','.pjax-js','data-pjax','.vercount','meta[name=page-config]'],
+ switches: {'article': Pjax.switches.sideBySide},
+ switchesOptions: {
+   'article': {
+     classNames: {
+       remove: "pjax-out",
+       add: "pjax-in"
+     }
+   }
+ }
+});
+document.addEventListener("pjax:complete", reset);document.addEventListener('pjax:success', _ => {
+ const script = document.createElement('script');
+ script.src = 'https://vercount.one/js';
+ document.head.appendChild(script);
+});reset()})</script><script class="pjax-js">reset= () => {document.querySelector('.lg-container')?.remove()
+const postBg = document.querySelector('#post-bg');
+if (postBg) lightGallery(postBg, {
+  plugins: [lgZoom,lgThumbnail],
+  selector: '.item-img'})}</script><script>window.addEventListener("load",() => {pjax = new Pjax({
+ cacheBust: false,
+ selectors: ['title','article','#aside-block','.pjax-js','data-pjax','.vercount','meta[name=page-config]'],
+ switches: {'article': Pjax.switches.sideBySide},
+ switchesOptions: {
+   'article': {
+     classNames: {
+       remove: "pjax-out",
+       add: "pjax-in"
+     }
+   }
+ }
+});
+document.addEventListener("pjax:complete", reset);document.addEventListener('pjax:success', _ => {
+ const script = document.createElement('script');
+ script.src = 'https://vercount.one/js';
+ document.head.appendChild(script);
+});reset()})</script><meta name="generator" content="Hexo 8.1.2"></head><body><div class="loading" style="opacity: 0;"><div class="loadingBar left"></div><div class="loadingBar right"></div></div><main><header class="closed"><div class="navBtn"><i class="navBtnIcon"><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span></i></div><nav><div class="navItem" id="search-header"><span class="navItemTitle"><input autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="数据检索" spellcheck="false" maxlength="50" type="text" id="search-input"></span></div><div class="navItem" id="search-holder"></div><div class="search-popup" tabindex="0"><div id="search-result"></div></div><ol class="navContent"><li class="navItem"><a class="navBlock" href="/"><span class="navItemTitle">主仓</span></a></li><li class="navItem" matchdata="categories,tags"><a class="navBlock" href="/archives/"><span class="navItemTitle">档案馆</span></a></li><li class="navItem"><a class="navBlock" target="_blank" rel="noopener" href="https://club.elior.ink/"><span class="navItemTitle">计协官网</span></a></li></ol></nav></header><article><div id="post-bg"><div id="post-title"><h1>Java后端</h1><div id="post-info"><span>文章发布时间: <div class="control"><time datetime="2026-12-26T19:30:00.000Z" id="date"> 2026-12-27</time></div></span><br><span>最后更新时间: <div class="control"><time datetime="2026-12-26T20:40:16.149Z" id="updated"> 2026-12-27</time></div></span><br><span id="vercount_container_page_pv">页面浏览: <span class="control" id="vercount_value_page_pv">加载中...</span></span></div></div><hr><div id="post-content"><h1 id="Java后端从入门到实战：自己写个水质监测系统"><a href="#Java后端从入门到实战：自己写个水质监测系统" class="headerlink" title="Java后端从入门到实战：自己写个水质监测系统"></a>Java后端从入门到实战：自己写个水质监测系统</h1><blockquote>
+<p>上期说下篇写点后端基础,这期就拿计协备赛的项目<strong>赣鄱水哨</strong>来讲讲<br>假设现在船在A点测了两次水温,第一次20℃,第二次21℃。地图上要显示21℃,历史记录里两次都得有。那第一次的20℃该不该改掉？</p>
+</blockquote>
+<span id="more"></span>
+
+<p>先把答案写前面,<strong>又测了一次就新增一条,上次手抖录错了才修改原来那条</strong>。<br>这两句话翻译成SQL就分别是 <code>INSERT</code> 和 <code>UPDATE</code>。要是上来就给A点的水温改成21℃,等前端找我要历史曲线的时候,我也只能给他画一个点了。</p>
+<div id="water-practice"></div>
+
+<p><strong>先在这儿试一下</strong>。点「新增采样」再点「发送请求」,A点就多了一条22℃的记录。切到「写 SQL」查一下平均水温,看看刚才加的那条算进去没？</p>
+<iframe src="/water-lab/practice.html" title="水质采样练习台，模拟接口与 SQLite 共用数据" allow="autoplay 'none'" style="display:block;width:100%;height:650px;border:0;margin:16px 0" loading="lazy"></iframe>
+
+<p>这里用浏览器里的 SQLite 执行 SQL,接口按下面的 Java 代码模拟。数据只在当前页面里,刷新或点「重置」就能重来。想看真正的 Java 接口,启动下面的配套项目后打开 <a target="_blank" rel="noopener" href="http://localhost:8080/">本机练习台</a>,操作会写进项目当前连接的数据库。</p>
+<p>这期篇幅有点长,可以分三次看</p>
+<ol>
+<li>先把项目跑起来,弄明白浏览器里输个网址,怎么就执行了我写的Java代码</li>
+<li>自己建表,用SQL增删改查,再把这四个操作写成接口</li>
+<li>回到赣鄱水哨,看看数据重复了、两个人同时修改、查得越来越慢该怎么办</li>
+</ol>
+<p><a href="/downloads/water-lab.zip">这期配套的练习项目点这里下载</a>（解压后用IDEA打开有 <code>pom.xml</code> 的那层文件夹）。为了方便跟着敲,我把练习项目单独拿出来写了,不需要先搞条船回来。后面标了 <strong>ganpo</strong> 的才是原项目代码。<br>学习路线参考了这篇<a target="_blank" rel="noopener" href="https://blog.csdn.net/libra1313/article/details/156856550">Java 后端开发（从菜鸟到起飞）</a>。</p>
+<h2 id="一、先把Java跑起来"><a href="#一、先把Java跑起来" class="headerlink" title="一、先把Java跑起来"></a>一、先把Java跑起来</h2><blockquote>
+<p>上期装的JDK 21可以接着用,项目按Java 17编译<br>准备好IDEA、Maven和一个浏览器,数据库先用项目自带的H2,后面再换MySQL</p>
+</blockquote>
+<p>打开一个新的cmd窗口输入</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs text">java -version<br>javac -version<br>mvn -v<br></code></pre></td></tr></table></figure>
+
+<p>第三条会把Maven用的Java版本和安装位置也打印出来。要是前两条都对,第三条提示找不到命令,先看一下Maven解压目录下面的 <code>bin</code> 加没加到Path里。用IDEA自带的Maven也行,右边Maven面板里双击 <code>Lifecycle</code> 下的 <code>test</code> 就能跑测试。</p>
+<p>上期写HelloWorld的时候,一个java文件就能跑。这次解压完大概长这样</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><code class="hljs text">water-lab<br>├─ pom.xml<br>└─ src<br>   ├─ main<br>   │  ├─ java/lab<br>   │  │  ├─ WaterApplication.java<br>   │  │  ├─ SampleController.java<br>   │  │  └─ SampleService.java<br>   │  └─ resources<br>   │     ├─ application.properties<br>   │     ├─ schema.sql<br>   │     └─ data.sql<br>   └─ test/java/lab/WaterTest.java<br></code></pre></td></tr></table></figure>
+
+<p><strong>Maven</strong> 帮忙下载依赖、编译、测试、打包。需要什么依赖就在 <code>pom.xml</code> 里写,比如要用Spring写网页接口,在 <code>dependencies</code> 里加上</p>
+<figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs xml"><span class="hljs-tag">&lt;<span class="hljs-name">dependency</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">groupId</span>&gt;</span>org.springframework.boot<span class="hljs-tag">&lt;/<span class="hljs-name">groupId</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">artifactId</span>&gt;</span>spring-boot-starter-web<span class="hljs-tag">&lt;/<span class="hljs-name">artifactId</span>&gt;</span><br><span class="hljs-tag">&lt;/<span class="hljs-name">dependency</span>&gt;</span><br></code></pre></td></tr></table></figure>
+
+<p>练习里还加了 <code>starter-jdbc</code> 用来操作数据库,H2和MySQL的驱动负责跟各自的数据库打交道,<code>starter-test</code> 留给后面测试。版本跟ganpo一样用Spring Boot 3.5.7。</p>
+<h3 id="第一个接口还是HelloWorld"><a href="#第一个接口还是HelloWorld" class="headerlink" title="第一个接口还是HelloWorld"></a>第一个接口还是HelloWorld</h3><p>打开 <strong>WaterApplication.java</strong></p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">package</span> lab;<br><br><span class="hljs-keyword">import</span> org.springframework.boot.SpringApplication;<br><span class="hljs-keyword">import</span> org.springframework.boot.autoconfigure.SpringBootApplication;<br><span class="hljs-keyword">import</span> org.springframework.web.bind.annotation.*;<br><br><span class="hljs-meta">@SpringBootApplication</span><br><span class="hljs-meta">@RestController</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">WaterApplication</span> &#123;<br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-type">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> &#123;<br>        SpringApplication.run(WaterApplication.class, args);<br>    &#125;<br><br>    <span class="hljs-meta">@GetMapping(&quot;/hello&quot;)</span><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">String</span> <span class="hljs-title function_">hello</span><span class="hljs-params">(<span class="hljs-meta">@RequestParam(defaultValue = &quot;王工&quot;)</span> String name)</span> &#123;<br>        <span class="hljs-keyword">return</span> <span class="hljs-string">&quot;你好，&quot;</span> + name;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<p>点 <code>main</code> 左边的绿色小三角,或者在有pom.xml的目录里打开cmd输入</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">mvn spring-boot:run<br></code></pre></td></tr></table></figure>
+
+<p>第一次要下载依赖,等控制台出现 <code>Started WaterApplication</code> 再去浏览器里试。<strong>这个窗口先别关</strong>,上期程序打印完就退出了,这次它还得等下一位来访问。</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs text">http://localhost:8080/hello             → 你好，王工<br>http://localhost:8080/hello?name=小李    → 你好，小李<br></code></pre></td></tr></table></figure>
+
+<p>试着把 <code>return</code> 前面加一句 <code>System.out.println(name);</code>,再刷新一下。IDEA下面多了个“小李”,浏览器显示的是“你好，小李”。<strong>打印到控制台</strong>和<strong>把结果返回给发请求的人</strong>在这就看出区别了。</p>
+<h3 id="顺带把HTTP拆一下"><a href="#顺带把HTTP拆一下" class="headerlink" title="顺带把HTTP拆一下"></a>顺带把HTTP拆一下</h3><p>按 <strong>F12</strong> 打开开发者工具,点网络（Network）,刷新网页,选中hello那条请求。</p>
+<ul>
+<li>Headers里看 <strong>Request Method</strong>,刚才用的是GET。再看状态码,成功的话是200。</li>
+<li>Payload里可以看到问号后面的查询参数 <code>name=小李</code>。</li>
+<li>Response里就是方法返回给浏览器的内容。</li>
+</ul>
+<p><code>@SpringBootApplication</code> 标记启动类,Spring默认会从它所在的包往下找要管理的类。所以后面新建的两个类也放在 <code>lab</code> 里。放到隔壁包去了,代码能编译,访问却一直404,这时候先看看文件第一行的 <code>package</code>。</p>
+<h2 id="二、数据到底存在哪"><a href="#二、数据到底存在哪" class="headerlink" title="二、数据到底存在哪"></a>二、数据到底存在哪</h2><blockquote>
+<p>现在有个偷懒的办法,先用上期学的Java语法存三条数据</p>
+</blockquote>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">record</span> <span class="hljs-title class_">Reading</span><span class="hljs-params">(<span class="hljs-type">long</span> id, String point, <span class="hljs-type">double</span> temp)</span> &#123;&#125;<br><span class="hljs-type">List</span>&lt;Reading&gt; <span class="hljs-variable">rows</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();<br>rows.add(<span class="hljs-keyword">new</span> <span class="hljs-title class_">Reading</span>(<span class="hljs-number">1</span>, <span class="hljs-string">&quot;B&quot;</span>, <span class="hljs-number">18</span>));<br>rows.add(<span class="hljs-keyword">new</span> <span class="hljs-title class_">Reading</span>(<span class="hljs-number">2</span>, <span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-number">20</span>));<br>rows.add(<span class="hljs-keyword">new</span> <span class="hljs-title class_">Reading</span>(<span class="hljs-number">3</span>, <span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-number">21</span>));<br><span class="hljs-keyword">for</span> (Reading r : rows) &#123;<br>    <span class="hljs-keyword">if</span> (<span class="hljs-string">&quot;A&quot;</span>.equals(r.point())) System.out.println(r.temp());<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<p>这段放进方法里跑,文件开头记得导入 <code>java.util.*</code>。<strong>record</strong> 可以用来装一组数据,Java会帮我们生成构造方法以及 <code>id()</code>、<code>point()</code>、<code>temp()</code> 这些取值的方法。<strong>List</strong> 允许重复,两次A都能放进去。尖括号里的Reading限制了往里放的类型。</p>
+<p>运行效果↓</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs text">20.0<br>21.0<br></code></pre></td></tr></table></figure>
+
+<p>如果再从页面录入一条22℃,然后关掉程序重新打开,上面写死的三条还在,新录的22℃没了。要是想下次打开还能查到,就得把数据保存下来。</p>
+<p>练习项目的 <strong>application.properties</strong> 里写了这几行</p>
+<figure class="highlight properties"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs properties"><span class="hljs-attr">server.address</span>=<span class="hljs-string">127.0.0.1</span><br><span class="hljs-attr">server.port</span>=<span class="hljs-string">8080</span><br><span class="hljs-attr">spring.datasource.url</span>=<span class="hljs-string">jdbc:h2:mem:water;MODE=MySQL;DB_CLOSE_DELAY=-1</span><br><span class="hljs-attr">spring.datasource.username</span>=<span class="hljs-string">sa</span><br><span class="hljs-attr">spring.datasource.password</span>=<span class="hljs-string"></span><br><span class="hljs-attr">spring.sql.init.mode</span>=<span class="hljs-string">always</span><br><span class="hljs-attr">spring.sql.init.encoding</span>=<span class="hljs-string">UTF-8</span><br></code></pre></td></tr></table></figure>
+
+<p>注意 <strong>mem</strong> 这三个字母,这里特意用的是内存数据库,方便每次重启都能从同样的三条数据开始练习。H2也可以存到硬盘,把url改成下面这样就行</p>
+<figure class="highlight properties"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs properties"><span class="hljs-attr">spring.datasource.url</span>=<span class="hljs-string">jdbc:h2:file:./data/water;MODE=MySQL</span><br></code></pre></td></tr></table></figure>
+
+<p>用文件库时<strong>第一次</strong>先保留原来的 <code>always</code> 初始化表和数据,第一次成功后把 <code>spring.sql.init.mode</code> 改成 <code>never</code> 再启动。否则第二次又去建同一张表会报错。相对路径从程序的工作目录算起。</p>
+<h2 id="三、数据库从建表开始"><a href="#三、数据库从建表开始" class="headerlink" title="三、数据库从建表开始"></a>三、数据库从建表开始</h2><blockquote>
+<p>一个数据库里能有很多张表,一张表里有很多行,每一列规定这一项能填什么<br>先想清楚<strong>一行代表什么</strong>,后面能省不少事</p>
+</blockquote>
+<p>要是直接建一张表,每行写点位名、经纬度、水温、采样时间,同一个点测一万次,名字跟经纬度也跟着写了一万次。练习里假设点位固定,拆成两张表</p>
+<ul>
+<li><code>station</code> 一行代表一个采样点</li>
+<li><code>reading</code> 一行代表一次采样,通过 <code>station_id</code> 找到在哪测的</li>
+</ul>
+<p>一个点位可以有很多条采样记录,一条记录只属于一个点位,这就叫<strong>一对多</strong>。实际航行时每次测量的位置可能有偏差,ganpo就把当时的经纬度也保存在采样表里,不然以后挪一下点位,连去年的船都跟着挪了。</p>
+<h3 id="1-建表"><a href="#1-建表" class="headerlink" title="1.建表"></a>1.建表</h3><p>打开 <strong>schema.sql</strong>,启动时会先执行这里的语句</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">CREATE TABLE</span> station (<br>    id <span class="hljs-type">BIGINT</span> <span class="hljs-keyword">PRIMARY KEY</span>,<br>    name <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">80</span>) <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">UNIQUE</span><br>);<br><br><span class="hljs-keyword">CREATE TABLE</span> reading (<br>    id <span class="hljs-type">BIGINT</span> AUTO_INCREMENT <span class="hljs-keyword">PRIMARY KEY</span>,<br>    station_id <span class="hljs-type">BIGINT</span> <span class="hljs-keyword">NOT NULL</span>,<br>    ts <span class="hljs-type">BIGINT</span> <span class="hljs-keyword">NOT NULL</span>,<br>    temp <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">5</span>,<span class="hljs-number">2</span>) <span class="hljs-keyword">NOT NULL</span>,<br>    rev <span class="hljs-type">INT</span> <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">DEFAULT</span> <span class="hljs-number">0</span>,<br>    <span class="hljs-keyword">FOREIGN KEY</span> (station_id) <span class="hljs-keyword">REFERENCES</span> station(id),<br>    <span class="hljs-keyword">UNIQUE</span> (station_id, ts)<br>);<br></code></pre></td></tr></table></figure>
+
+<p>第一次看建表语句可以从左到右读,<strong>列名、类型、限制条件</strong>。</p>
+<ol>
+<li><code>PRIMARY KEY</code> 主键,用来认出某一行。两个点的水温可以一样,id不能一样。<code>AUTO_INCREMENT</code> 让数据库自己分配编号,删掉第2条也不用给第3条重新编号。</li>
+<li><code>VARCHAR(80)</code> 存变长字符串,<code>NOT NULL</code> 不允许缺值。空字符串跟NULL是两回事,只写NOT NULL仍然能填一个空串。</li>
+<li><code>DECIMAL(5,2)</code> 总共5位数字,其中小数占2位,能放下123.45。<code>BIGINT</code> 存整数,练习里的ts统一用毫秒时间戳。</li>
+<li><code>FOREIGN KEY</code> 外键,往reading里写99号点以前,station里得有99号点。反过来,还有记录引用A点时直接删A点也会被拦住。</li>
+<li><code>UNIQUE (station_id, ts)</code> 两列合起来不能重复。练习约定同一个点同一毫秒只有一条记录。要是两台设备可以同时在A点采样,这条约定就得重新考虑了。</li>
+<li><code>rev</code> 是版本号,默认从0开始,先给后面两个人同时修改留个位置。</li>
+</ol>
+<h3 id="2-往里面加几条数据"><a href="#2-往里面加几条数据" class="headerlink" title="2.往里面加几条数据"></a>2.往里面加几条数据</h3><p><strong>data.sql</strong> 里的内容如下,先插点位再插记录（外键还记得吧）</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">INSERT INTO</span> station(id, name) <span class="hljs-keyword">VALUES</span> (<span class="hljs-number">1</span>, <span class="hljs-string">&#x27;A&#x27;</span>), (<span class="hljs-number">2</span>, <span class="hljs-string">&#x27;B&#x27;</span>), (<span class="hljs-number">3</span>, <span class="hljs-string">&#x27;C&#x27;</span>);<br><span class="hljs-keyword">INSERT INTO</span> reading(station_id, ts, temp) <span class="hljs-keyword">VALUES</span><br>    (<span class="hljs-number">2</span>, <span class="hljs-number">1700000000000</span>, <span class="hljs-number">18.00</span>),<br>    (<span class="hljs-number">1</span>, <span class="hljs-number">1700000300000</span>, <span class="hljs-number">20.00</span>),<br>    (<span class="hljs-number">1</span>, <span class="hljs-number">1700000600000</span>, <span class="hljs-number">21.00</span>);<br></code></pre></td></tr></table></figure>
+
+<p>这三个时间相差300000毫秒,也就是5分钟。C点故意空着,等会儿用。</p>
+<p>想跟着敲SQL的话,在练习项目的配置文件里临时加一行 <code>spring.h2.console.enabled=true</code>,重启后打开 <a target="_blank" rel="noopener" href="http://localhost:8080/h2-console/">H2控制台</a>,JDBC URL照抄配置里等号后面的完整地址,用户名sa,密码留空,点击Connect。建表和插数据已经自动执行过了,从下面的SELECT开始就行。这个控制台只在本机练习时开,练完把那一行删掉。</p>
+<h3 id="3-查、改、删"><a href="#3-查、改、删" class="headerlink" title="3.查、改、删"></a>3.查、改、删</h3><figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> id, ts, temp <span class="hljs-keyword">FROM</span> reading<br><span class="hljs-keyword">WHERE</span> station_id <span class="hljs-operator">=</span> <span class="hljs-number">1</span><br><span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> ts <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span><br>LIMIT <span class="hljs-number">1</span>;<br></code></pre></td></tr></table></figure>
+
+<p>先从reading里挑出1号点,按时间从新到旧排,最后只要第一条。结果就是id为3的21℃。把 <code>LIMIT 1</code> 删掉,上一次的20℃也就出来了。</p>
+<p>假设现在发现第一次的20℃手抖少填了0.5℃,可以在练习库里开一个事务试试看。H2控制台先关掉自动提交,以下语句分步执行</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SET</span> AUTOCOMMIT <span class="hljs-literal">FALSE</span>;<br><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> reading <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">2</span>;<br><span class="hljs-keyword">UPDATE</span> reading <span class="hljs-keyword">SET</span> temp <span class="hljs-operator">=</span> <span class="hljs-number">20.50</span>, rev <span class="hljs-operator">=</span> rev <span class="hljs-operator">+</span> <span class="hljs-number">1</span> <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">2</span>;<br><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> reading <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">2</span>;<br><span class="hljs-keyword">DELETE</span> <span class="hljs-keyword">FROM</span> reading <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">2</span>;<br><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> reading <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">2</span>;<br><span class="hljs-keyword">ROLLBACK</span>;<br><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> reading <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> <span class="hljs-number">2</span>;<br><span class="hljs-keyword">SET</span> AUTOCOMMIT <span class="hljs-literal">TRUE</span>;<br></code></pre></td></tr></table></figure>
+
+<p>依次看到 <strong>20.00 → 20.50 → 查不到 → 20.00</strong>。最后的 <code>ROLLBACK</code> 把这次还没提交的修改和删除一起撤回了。想保存才用 <code>COMMIT</code>。<br><strong>写UPDATE和DELETE前先用同一个WHERE查一遍</strong>,忘记加条件就成了全表一起改。已经提交了再敲ROLLBACK也救不回来。</p>
+<h2 id="四、两张表怎么一起查"><a href="#四、两张表怎么一起查" class="headerlink" title="四、两张表怎么一起查"></a>四、两张表怎么一起查</h2><p>可以回到<a href="#water-practice">练习台</a>,点「写 SQL」选「各点平均水温」,把 COUNT(r.id) 换成 COUNT(*) 看看C点的次数。</p>
+<blockquote>
+<p>前端想显示“A点 21℃”,现在reading里只有个1,总不能让人家背点位编号吧</p>
+</blockquote>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> r.id, s.name, r.temp<br><span class="hljs-keyword">FROM</span> reading r<br><span class="hljs-keyword">JOIN</span> station s <span class="hljs-keyword">ON</span> r.station_id <span class="hljs-operator">=</span> s.id<br><span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> r.ts <span class="hljs-keyword">DESC</span>, r.id <span class="hljs-keyword">DESC</span>;<br></code></pre></td></tr></table></figure>
+
+<p><code>reading r</code> 就是给表取个短名字,两张表都有id,写成 <code>r.id</code> 才知道要哪个。拿第一条结果来说,3号记录的station_id是1,去station里找到id为1的那行,把名字A拿过来。</p>
+<p>再来个稍微麻烦一点的,<strong>每个点测了几次,平均水温多少,没测过的点也要显示</strong>。</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> s.name, <span class="hljs-built_in">COUNT</span>(r.id) <span class="hljs-keyword">AS</span> times_measured,<br>       ROUND(<span class="hljs-built_in">AVG</span>(r.temp), <span class="hljs-number">2</span>) <span class="hljs-keyword">AS</span> avg_temp<br><span class="hljs-keyword">FROM</span> station s<br><span class="hljs-keyword">LEFT</span> <span class="hljs-keyword">JOIN</span> reading r <span class="hljs-keyword">ON</span> r.station_id <span class="hljs-operator">=</span> s.id<br><span class="hljs-keyword">GROUP</span> <span class="hljs-keyword">BY</span> s.id, s.name<br><span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> s.id;<br></code></pre></td></tr></table></figure>
+
+<table>
+<thead>
+<tr>
+<th>点位</th>
+<th>次数</th>
+<th>平均水温</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A</td>
+<td>2</td>
+<td>20.50</td>
+</tr>
+<tr>
+<td>B</td>
+<td>1</td>
+<td>18.00</td>
+</tr>
+<tr>
+<td>C</td>
+<td>0</td>
+<td>NULL</td>
+</tr>
+</tbody></table>
+<p>把 <code>LEFT JOIN</code> 换成刚才的 <code>JOIN</code>,C点就消失了。左连接会把左边station里的C也留下来,右边没对应上的列用NULL补齐。这时候要是写 <code>COUNT(*)</code>,那一行也算进去,C就莫名其妙测了一次。所以这里数的是 <strong>COUNT(r.id)</strong>。平均水温也别直接把NULL改成0,没测和测到0℃差远了。</p>
+<p>再加个要求,只看测了两次以上（含两次）的点,在GROUP BY后面、ORDER BY前面加上 <code>HAVING COUNT(r.id) &gt;= 2</code>。<strong>WHERE先筛行,HAVING再筛分好组的结果</strong>。</p>
+<h2 id="五、把SQL接到Java上"><a href="#五、把SQL接到Java上" class="headerlink" title="五、把SQL接到Java上"></a>五、把SQL接到Java上</h2><blockquote>
+<p>先写 <strong>SampleService.java</strong>,再写接收请求的Controller<br>这两段可以直接对着下载的源码看,练习项目为了方便阅读把SQL放在Service里,ganpo里还有WaterStore专门负责执行SQL</p>
+</blockquote>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">package</span> lab;<br><br><span class="hljs-keyword">import</span> java.math.BigDecimal;<br><span class="hljs-keyword">import</span> java.util.*;<br><span class="hljs-keyword">import</span> org.springframework.jdbc.core.JdbcTemplate;<br><span class="hljs-keyword">import</span> org.springframework.stereotype.Service;<br><span class="hljs-keyword">import</span> org.springframework.transaction.annotation.Transactional;<br><span class="hljs-keyword">import</span> org.springframework.web.server.ResponseStatusException;<br><span class="hljs-keyword">import</span> org.springframework.dao.DuplicateKeyException;<br><span class="hljs-keyword">import</span> <span class="hljs-keyword">static</span> org.springframework.http.HttpStatus.*;<br><br><span class="hljs-meta">@Service</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">SampleService</span> &#123;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">final</span> JdbcTemplate db;<br><br>    <span class="hljs-type">public</span> <span class="hljs-title function_">SampleService</span><span class="hljs-params">(JdbcTemplate db)</span> &#123;<br>        <span class="hljs-built_in">this</span>.db = db;<br>    &#125;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">record</span> <span class="hljs-title class_">Row</span><span class="hljs-params">(<span class="hljs-type">long</span> id, String name, <span class="hljs-type">long</span> ts, BigDecimal temp, <span class="hljs-type">int</span> rev)</span> &#123;&#125;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">List</span>&lt;Row&gt; <span class="hljs-title function_">list</span><span class="hljs-params">(<span class="hljs-type">long</span> station, <span class="hljs-type">int</span> limit)</span> &#123;<br>        <span class="hljs-keyword">if</span> (limit &lt; <span class="hljs-number">1</span> || limit &gt; <span class="hljs-number">100</span>)<br>            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ResponseStatusException</span>(BAD_REQUEST, <span class="hljs-string">&quot;条数应在1到100之间&quot;</span>);<br>        <span class="hljs-keyword">return</span> db.query(<span class="hljs-string">&quot;&quot;&quot;</span><br><span class="hljs-string">            SELECT r.id, s.name, r.ts, r.temp, r.rev</span><br><span class="hljs-string">            FROM reading r JOIN station s ON r.station_id=s.id</span><br><span class="hljs-string">            WHERE r.station_id=? ORDER BY r.ts DESC, r.id DESC LIMIT ?</span><br><span class="hljs-string">            &quot;&quot;&quot;</span>, (rs, i) -&gt; <span class="hljs-keyword">new</span> <span class="hljs-title class_">Row</span>(rs.getLong(<span class="hljs-string">&quot;id&quot;</span>), rs.getString(<span class="hljs-string">&quot;name&quot;</span>),<br>                rs.getLong(<span class="hljs-string">&quot;ts&quot;</span>), rs.getBigDecimal(<span class="hljs-string">&quot;temp&quot;</span>), rs.getInt(<span class="hljs-string">&quot;rev&quot;</span>)),<br>            station, limit);<br>    &#125;<br><br>    <span class="hljs-keyword">private</span> <span class="hljs-type">void</span> <span class="hljs-title function_">check</span><span class="hljs-params">(BigDecimal temp)</span> &#123;<br>        <span class="hljs-keyword">if</span> (temp == <span class="hljs-literal">null</span> || temp.scale() &gt; <span class="hljs-number">2</span> ||<br>                temp.abs().compareTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">BigDecimal</span>(<span class="hljs-string">&quot;999.99&quot;</span>)) &gt; <span class="hljs-number">0</span>)<br>            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ResponseStatusException</span>(BAD_REQUEST, <span class="hljs-string">&quot;请检查水温格式&quot;</span>);<br>    &#125;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">add</span><span class="hljs-params">(<span class="hljs-type">long</span> station, <span class="hljs-type">long</span> ts, BigDecimal temp)</span> &#123;<br>        check(temp);<br>        <span class="hljs-keyword">if</span> (ts &lt;= <span class="hljs-number">0</span>) <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ResponseStatusException</span>(BAD_REQUEST, <span class="hljs-string">&quot;时间有误&quot;</span>);<br>        <span class="hljs-keyword">if</span> (db.queryForObject(<span class="hljs-string">&quot;SELECT COUNT(*) FROM station WHERE id=?&quot;</span>,<br>                Integer.class, station) == <span class="hljs-number">0</span>)<br>            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ResponseStatusException</span>(NOT_FOUND, <span class="hljs-string">&quot;点位不存在&quot;</span>);<br>        <span class="hljs-keyword">try</span> &#123;<br>            db.update(<span class="hljs-string">&quot;INSERT INTO reading(station_id,ts,temp) VALUES (?,?,?)&quot;</span>,<br>                station, ts, temp);<br>        &#125; <span class="hljs-keyword">catch</span> (DuplicateKeyException ex) &#123;<br>            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ResponseStatusException</span>(CONFLICT, <span class="hljs-string">&quot;同一时刻已经采过了&quot;</span>);<br>        &#125;<br>    &#125;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">edit</span><span class="hljs-params">(<span class="hljs-type">long</span> id, <span class="hljs-type">int</span> rev, BigDecimal temp)</span> &#123;<br>        check(temp);<br>        <span class="hljs-type">int</span> <span class="hljs-variable">n</span> <span class="hljs-operator">=</span> db.update(<span class="hljs-string">&quot;&quot;&quot;</span><br><span class="hljs-string">            UPDATE reading SET temp=?, rev=rev+1 WHERE id=? AND rev=?</span><br><span class="hljs-string">            &quot;&quot;&quot;</span>, temp, id, rev);<br>        <span class="hljs-keyword">if</span> (n == <span class="hljs-number">0</span>) <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ResponseStatusException</span>(CONFLICT, <span class="hljs-string">&quot;请刷新后再修改&quot;</span>);<br>    &#125;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">remove</span><span class="hljs-params">(<span class="hljs-type">long</span> id)</span> &#123;<br>        <span class="hljs-keyword">if</span> (db.update(<span class="hljs-string">&quot;DELETE FROM reading WHERE id=?&quot;</span>, id) == <span class="hljs-number">0</span>)<br>            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ResponseStatusException</span>(NOT_FOUND, <span class="hljs-string">&quot;记录不存在&quot;</span>);<br>    &#125;<br><br>    <span class="hljs-meta">@Transactional</span><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">addPair</span><span class="hljs-params">(<span class="hljs-type">long</span> station, <span class="hljs-type">long</span> ts, BigDecimal first, BigDecimal second)</span> &#123;<br>        add(station, ts, first);<br>        add(station, ts + <span class="hljs-number">300000</span>, second);<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<p>这么一大坨先看开头,<strong>db是谁给的？</strong></p>
+<p>上期自己创建对象要写 <code>new</code>,这里加上 <code>@Service</code> 后,Spring启动时会帮我们创建SampleService对象,看到构造方法需要一个JdbcTemplate,就把配置好的对象传进来。交给Spring管理的对象叫 <strong>Bean</strong>,通过构造方法把需要的对象传进来就叫<strong>构造器注入</strong>。同理,等会儿Controller也可以直接要一个SampleService。</p>
+<p><code>JdbcTemplate</code> 帮我们处理获取连接、执行语句、释放资源这些重复操作。这里用到的三个方法可以这么记</p>
+<ul>
+<li><code>query</code> 查多行。每读到一行就执行一次 <code>(rs, i) -&gt; new Row(...)</code>,rs拿这一行的列值,i是从0开始的行号。三条横着的双引号用来写多行字符串。</li>
+<li><code>queryForObject</code> 这里拿一个计数结果。就算没查到这个点,<code>COUNT(*)</code> 也会返回一行,值是0。</li>
+<li><code>update</code> 增删改都能用,返回受影响的行数。后面判断有没有人抢先修改就靠它了。</li>
+</ul>
+<p>SQL里的问号按出现的顺序绑定参数。比如 <code>list(1, 2)</code> 第一个问号填点位1,第二个填条数2。别拿用户输入直接拼SQL。温度这里用 <code>BigDecimal</code> 对应数据库的DECIMAL,<code>check</code> 只检查能不能按这个格式存进去,设备量程还得按实际传感器另定。</p>
+<h2 id="六、前端怎么调用这四个方法"><a href="#六、前端怎么调用这四个方法" class="headerlink" title="六、前端怎么调用这四个方法"></a>六、前端怎么调用这四个方法</h2><p>打开 <strong>SampleController.java</strong></p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">package</span> lab;<br><br><span class="hljs-keyword">import</span> java.math.BigDecimal;<br><span class="hljs-keyword">import</span> java.util.List;<br><span class="hljs-keyword">import</span> org.springframework.web.bind.annotation.*;<br><span class="hljs-keyword">import</span> <span class="hljs-keyword">static</span> org.springframework.http.HttpStatus.*;<br><br><span class="hljs-meta">@RestController</span><br><span class="hljs-meta">@RequestMapping(&quot;/readings&quot;)</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">SampleController</span> &#123;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">final</span> SampleService service;<br><br>    <span class="hljs-type">public</span> <span class="hljs-title function_">SampleController</span><span class="hljs-params">(SampleService service)</span> &#123;<br>        <span class="hljs-built_in">this</span>.service = service;<br>    &#125;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">record</span> <span class="hljs-title class_">Input</span><span class="hljs-params">(<span class="hljs-type">long</span> station, <span class="hljs-type">long</span> ts, BigDecimal temp)</span> &#123;&#125;<br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">record</span> <span class="hljs-title class_">Change</span><span class="hljs-params">(Integer rev, BigDecimal temp)</span> &#123;&#125;<br><br>    <span class="hljs-meta">@GetMapping</span><br>    <span class="hljs-keyword">public</span> List&lt;SampleService.Row&gt; list(<span class="hljs-meta">@RequestParam</span> <span class="hljs-type">long</span> station,<br>            <span class="hljs-meta">@RequestParam(defaultValue=&quot;10&quot;)</span> <span class="hljs-type">int</span> limit) &#123;<br>        <span class="hljs-keyword">return</span> service.list(station, limit);<br>    &#125;<br><br>    <span class="hljs-meta">@PostMapping</span><br>    <span class="hljs-meta">@ResponseStatus(CREATED)</span><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">add</span><span class="hljs-params">(<span class="hljs-meta">@RequestBody</span> Input body)</span> &#123;<br>        service.add(body.station(), body.ts(), body.temp());<br>    &#125;<br><br>    <span class="hljs-meta">@PutMapping(&quot;/&#123;id&#125;/temperature&quot;)</span><br>    <span class="hljs-meta">@ResponseStatus(NO_CONTENT)</span><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">edit</span><span class="hljs-params">(<span class="hljs-meta">@PathVariable</span> <span class="hljs-type">long</span> id, <span class="hljs-meta">@RequestBody</span> Change body)</span> &#123;<br>        <span class="hljs-keyword">if</span> (body.rev() == <span class="hljs-literal">null</span>)<br>            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">org</span>.springframework.web.server.ResponseStatusException(BAD_REQUEST);<br>        service.edit(id, body.rev(), body.temp());<br>    &#125;<br><br>    <span class="hljs-meta">@DeleteMapping(&quot;/&#123;id&#125;&quot;)</span><br>    <span class="hljs-meta">@ResponseStatus(NO_CONTENT)</span><br>    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">remove</span><span class="hljs-params">(<span class="hljs-meta">@PathVariable</span> <span class="hljs-type">long</span> id)</span> &#123;<br>        service.remove(id);<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<p>这里一下子出来三个接参数的注解,拿修改水温举个例子</p>
+<figure class="highlight http"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs http"><span class="hljs-keyword">PUT</span> <span class="hljs-string">/readings/3/temperature</span> <span class="hljs-meta">HTTP/1.1</span><br><span class="hljs-attribute">Content-Type</span><span class="hljs-punctuation">: </span>application/json<br><br><span class="language-json"><span class="hljs-punctuation">&#123;</span><span class="hljs-attr">&quot;rev&quot;</span><span class="hljs-punctuation">:</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span><span class="hljs-attr">&quot;temp&quot;</span><span class="hljs-punctuation">:</span><span class="hljs-number">21.50</span><span class="hljs-punctuation">&#125;</span></span><br></code></pre></td></tr></table></figure>
+
+<p>网址里面的3由 <strong>@PathVariable</strong> 接,告诉Java改哪一条。空行下面那段JSON交给 <strong>@RequestBody</strong> 转成Change对象。之前查数据时跟在问号后面的 <code>station=1</code> 是 <strong>@RequestParam</strong> 接的。</p>
+<p>专门写个Change是因为修改水温只用到版本号和温度,没必要把整条记录都让前端重新填一遍。像这样专门用来传数据的对象也经常被叫做 <strong>DTO</strong>。</p>
+<h3 id="自己发几次请求试一下"><a href="#自己发几次请求试一下" class="headerlink" title="自己发几次请求试一下"></a>自己发几次请求试一下</h3><blockquote>
+<p>以下在Windows的 <strong>PowerShell</strong> 里一行一行运行,后端保持开启。先用刚启动的内存库,如果已经改过数据就重启一下</p>
+</blockquote>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs powershell"><span class="hljs-variable">$base</span> = <span class="hljs-string">&#x27;http://localhost:8080/readings&#x27;</span><br><span class="hljs-built_in">Invoke-RestMethod</span> <span class="hljs-string">&quot;<span class="hljs-variable">$</span>&#123;base&#125;?station=1&amp;limit=2&quot;</span> | <span class="hljs-built_in">Format-Table</span><br></code></pre></td></tr></table></figure>
+
+<p>运行效果↓</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs text">id name            ts  temp rev<br>-- ----            --  ---- ---<br> 3 A    1700000600000 21.00   0<br> 2 A    1700000300000 20.00   0<br></code></pre></td></tr></table></figure>
+
+<p>再加一条22℃的,查出来以后拿到它的id,把温度改成22.5℃,最后删掉这条练习数据</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs powershell"><span class="hljs-variable">$json</span> = <span class="hljs-string">&#x27;application/json&#x27;</span><br><span class="hljs-variable">$body</span> = <span class="hljs-string">&#x27;&#123;&quot;station&quot;:1,&quot;ts&quot;:1700000900000,&quot;temp&quot;:22&#125;&#x27;</span><br><span class="hljs-built_in">Invoke-RestMethod</span> <span class="hljs-variable">$base</span> <span class="hljs-literal">-Method</span> Post <span class="hljs-literal">-ContentType</span> <span class="hljs-variable">$json</span> <span class="hljs-literal">-Body</span> <span class="hljs-variable">$body</span><br><br><span class="hljs-variable">$row</span> = (<span class="hljs-built_in">Invoke-RestMethod</span> <span class="hljs-string">&quot;<span class="hljs-variable">$</span>&#123;base&#125;?station=1&amp;limit=1&quot;</span>)[<span class="hljs-number">0</span>]<br><span class="hljs-variable">$id</span> = <span class="hljs-variable">$row</span>.id<br><span class="hljs-built_in">Invoke-RestMethod</span> <span class="hljs-string">&quot;<span class="hljs-variable">$base</span>/<span class="hljs-variable">$id</span>/temperature&quot;</span> <span class="hljs-literal">-Method</span> Put <span class="hljs-literal">-ContentType</span> <span class="hljs-variable">$json</span> <span class="hljs-literal">-Body</span> <span class="hljs-string">&#x27;&#123;&quot;rev&quot;:0,&quot;temp&quot;:22.5&#125;&#x27;</span><br><span class="hljs-built_in">Invoke-RestMethod</span> <span class="hljs-string">&quot;<span class="hljs-variable">$</span>&#123;base&#125;?station=1&quot;</span> | <span class="hljs-built_in">Format-Table</span><br><br><span class="hljs-built_in">Invoke-RestMethod</span> <span class="hljs-string">&quot;<span class="hljs-variable">$base</span>/<span class="hljs-variable">$id</span>&quot;</span> <span class="hljs-literal">-Method</span> Delete<br><span class="hljs-built_in">Invoke-RestMethod</span> <span class="hljs-string">&quot;<span class="hljs-variable">$</span>&#123;base&#125;?station=1&quot;</span> | <span class="hljs-built_in">Format-Table</span><br></code></pre></td></tr></table></figure>
+
+<p>新增成功返回 <strong>201</strong>,修改和删除成功返回 <strong>204</strong>,后两种操作成功时窗口里没打印正文很正常。修改完第一行的rev应该是1,删除后又只剩原来的两条了。</p>
+<p>再故意输错几次,看能不能预判一下状态码</p>
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>状态码</th>
+<th>在哪一步停下来的</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GET &#x2F;readings?station&#x3D;1&amp;limit&#x3D;abc</td>
+<td>400</td>
+<td>abc转不成整数,还没进方法</td>
+</tr>
+<tr>
+<td>GET &#x2F;readings?station&#x3D;1&amp;limit&#x3D;0</td>
+<td>400</td>
+<td>能转成数字,被Service里的if拦住</td>
+</tr>
+<tr>
+<td>POST到不存在的点位</td>
+<td>404</td>
+<td>点位计数为0</td>
+</tr>
+<tr>
+<td>同一份新增请求连发两次</td>
+<td>第二次409</td>
+<td>数据库唯一约束拦住了</td>
+</tr>
+<tr>
+<td>POST时把JSON当普通文本发</td>
+<td>415</td>
+<td>请求正文类型不匹配</td>
+</tr>
+</tbody></table>
+<h2 id="七、两个人同时改一条记录会怎样"><a href="#七、两个人同时改一条记录会怎样" class="headerlink" title="七、两个人同时改一条记录会怎样"></a>七、两个人同时改一条记录会怎样</h2><p>在<a href="#water-practice">练习台</a>重置后选「修改水温」,保持版本号0连续发送两次,第二次就能看到409。</p>
+<blockquote>
+<p>还记得建表留的那个rev吗？现在给它安排点活</p>
+</blockquote>
+<p>我和小李同时打开3号记录,都是21℃,版本都是0。我改成21.5℃点保存,小李那边页面还没刷新,又改成22℃点保存。要是SQL只写 <code>WHERE id=3</code>,我的修改就这么没了。</p>
+<p>把Service里的两个问号代进去看一下（这里省略温度的占位符）</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">UPDATE</span> reading <span class="hljs-keyword">SET</span> temp<span class="hljs-operator">=</span><span class="hljs-number">21.50</span>, rev<span class="hljs-operator">=</span>rev<span class="hljs-operator">+</span><span class="hljs-number">1</span> <span class="hljs-keyword">WHERE</span> id<span class="hljs-operator">=</span><span class="hljs-number">3</span> <span class="hljs-keyword">AND</span> rev<span class="hljs-operator">=</span><span class="hljs-number">0</span>;<br><span class="hljs-keyword">UPDATE</span> reading <span class="hljs-keyword">SET</span> temp<span class="hljs-operator">=</span><span class="hljs-number">22.00</span>, rev<span class="hljs-operator">=</span>rev<span class="hljs-operator">+</span><span class="hljs-number">1</span> <span class="hljs-keyword">WHERE</span> id<span class="hljs-operator">=</span><span class="hljs-number">3</span> <span class="hljs-keyword">AND</span> rev<span class="hljs-operator">=</span><span class="hljs-number">0</span>;<br></code></pre></td></tr></table></figure>
+
+<p>第一句执行完版本已经是1,第二句还在找版本0,所以受影响的行数是0。Java收到这个0就返回409,让小李重新查一下再决定改不改。这种做法叫<strong>乐观锁</strong>。</p>
+<p>注意一定要把版本条件写进UPDATE。要是用Java先查一次版本,判断相等,然后单独按id更新,中间这段时间别人照样能把它改了。练习里删除只按id判断,如果删除也要防止误删别人刚更新的数据,同样得带上版本。</p>
+<h2 id="八、一次要存两条-只存进去一条怎么办"><a href="#八、一次要存两条-只存进去一条怎么办" class="headerlink" title="八、一次要存两条,只存进去一条怎么办"></a>八、一次要存两条,只存进去一条怎么办</h2><p>先到<a href="#water-practice">练习台</a>的「写 SQL」里选「事务回滚」,运行一次就能对比回滚前后的水温。</p>
+<p><code>addPair</code> 是留给测试用的批量录入方法。假如一批数据规定要么全收,要么退回去重新检查,可以做个小实验</p>
+<ol>
+<li>第一条给B点填 <code>1699999700000</code>,这个时间还没测过,能插进去</li>
+<li>第二条时间加300000,正好撞上B点原来的 <code>1700000000000</code>,会抛异常</li>
+<li>再查一下B点,看看第一条还在不在</li>
+</ol>
+<p>在测试里通过Spring注入的service调用 <code>addPair</code>,进入方法前Spring开启事务。第二次抛出的 <code>ResponseStatusException</code> 属于运行时异常,传出方法后,第一条跟着回滚。要是把异常抓住只打印个“出错了”然后正常返回,事务就有可能提交。</p>
+<p><strong>@Transactional</strong> 这次写在外层的public方法上。Spring默认是通过代理对象帮忙开事务的,同一个类里直接调用自己的方法不会重新经过代理。假如只给里面的add加注解,再从没有事务的addPair里直接调它,就得不到这次想要的整批回滚效果。</p>
+<p>拿这个例子记一下数据库事务的 <strong>ACID</strong></p>
+<ul>
+<li><strong>原子性</strong> 两条一起成功或者一起撤回。</li>
+<li><strong>一致性</strong> 提交后依旧满足约束和业务规则。比如采样必须属于一个存在的点位,这条靠外键保证。</li>
+<li><strong>隔离性</strong> 两个事务同时操作时能看到对方哪些改动,取决于隔离级别。</li>
+<li><strong>持久性</strong> 持久化数据库提交成功后,正常重启数据还在。我们为了重置方便开的内存库,关掉进程当然就没了。</li>
+</ul>
+<h3 id="自己开两个窗口看看隔离性"><a href="#自己开两个窗口看看隔离性" class="headerlink" title="自己开两个窗口看看隔离性"></a>自己开两个窗口看看隔离性</h3><p>后面换成MySQL的InnoDB表后,开两个<strong>独立连接</strong>,先在窗口B执行 <code>SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED;</code>,再按下面顺序来。假设3号记录还是21℃。</p>
+<table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>窗口A</th>
+<th>窗口B</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><code>START TRANSACTION;</code></td>
+<td><code>START TRANSACTION;</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>UPDATE reading SET temp=23 WHERE id=3;</code></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td></td>
+<td><code>SELECT temp FROM reading WHERE id=3;</code> 读到21</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>COMMIT;</code></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td></td>
+<td>再执行一次同样的SELECT,读到23</td>
+</tr>
+<tr>
+<td>6</td>
+<td></td>
+<td><code>COMMIT;</code></td>
+</tr>
+</tbody></table>
+<p>第三步没读到没提交的23,也就是避免了<strong>脏读</strong>。同一个事务里两次读同一行结果不同,叫<strong>不可重复读</strong>。再把B的隔离级别换成 <code>REPEATABLE READ</code>,A这次改回21,按同样的步骤重做。B的两次普通SELECT会沿用第一次一致性读的快照,都读到23,等B提交后重新查才看到21。这里用的是普通查询,加了 <code>FOR UPDATE</code> 的锁定读不能这么套。</p>
+<h2 id="九、换成MySQL-让数据留下来"><a href="#九、换成MySQL-让数据留下来" class="headerlink" title="九、换成MySQL,让数据留下来"></a>九、换成MySQL,让数据留下来</h2><blockquote>
+<p>前面H2跟着Java一起启动,现在数据库单独跑,即使把Java程序关了也能打开数据库查数据<br>以下用本机MySQL 8、InnoDB,练习库单独建,别直接拿项目里的库练删除</p>
+</blockquote>
+<p>Windows安装好MySQL Server并启动服务后,在cmd里输入 <code>mysql -u root -p</code>,回车后再输安装时设置的密码。只装了图形化客户端的同学记得看一下服务端装了没（当初装JDK还得分清JRE,现在装数据库也得分一下）。</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">CREATE</span> DATABASE water_lab <span class="hljs-keyword">CHARACTER SET</span> utf8mb4;<br>USE water_lab;<br><span class="hljs-keyword">SELECT</span> DATABASE();<br></code></pre></td></tr></table></figure>
+
+<p>在有pom.xml的目录打开的mysql客户端里,分别执行以下两行。要是提示找不到文件,把路径换成自己电脑上用正斜杠分隔的完整路径</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs text">source src/main/resources/schema.sql<br>source src/main/resources/data.sql<br></code></pre></td></tr></table></figure>
+
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SHOW</span> TABLES;<br><span class="hljs-keyword">SHOW</span> <span class="hljs-keyword">CREATE TABLE</span> reading;<br><span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">COUNT</span>(<span class="hljs-operator">*</span>) <span class="hljs-keyword">FROM</span> reading;<br></code></pre></td></tr></table></figure>
+
+<p>能看到两张表、reading的建表语句和计数3,就可以给练习程序单独建个本地账号了。把下面引号里的提示换成自己设置的密码。</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">USER</span> <span class="hljs-string">&#x27;water_app&#x27;</span>@<span class="hljs-string">&#x27;localhost&#x27;</span> IDENTIFIED <span class="hljs-keyword">BY</span> <span class="hljs-string">&#x27;这里换成自己的密码&#x27;</span>;<br><span class="hljs-keyword">GRANT</span> <span class="hljs-keyword">SELECT</span> <span class="hljs-keyword">ON</span> water_lab.station <span class="hljs-keyword">TO</span> <span class="hljs-string">&#x27;water_app&#x27;</span>@<span class="hljs-string">&#x27;localhost&#x27;</span>;<br><span class="hljs-keyword">GRANT</span> <span class="hljs-keyword">SELECT</span>, <span class="hljs-keyword">INSERT</span>, <span class="hljs-keyword">UPDATE</span>, <span class="hljs-keyword">DELETE</span> <span class="hljs-keyword">ON</span> water_lab.reading <span class="hljs-keyword">TO</span> <span class="hljs-string">&#x27;water_app&#x27;</span>@<span class="hljs-string">&#x27;localhost&#x27;</span>;<br></code></pre></td></tr></table></figure>
+
+<p>退出mysql,在 <code>src/main/resources</code> 下新建 <strong>application-mysql.properties</strong></p>
+<figure class="highlight properties"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs properties"><span class="hljs-attr">spring.datasource.url</span>=<span class="hljs-string">jdbc:mysql://localhost:3306/water_lab</span><br><span class="hljs-attr">spring.datasource.username</span>=<span class="hljs-string">water_app</span><br><span class="hljs-attr">spring.datasource.password</span>=<span class="hljs-string">$&#123;WATER_DB_PASSWORD&#125;</span><br><span class="hljs-attr">spring.sql.init.mode</span>=<span class="hljs-string">never</span><br></code></pre></td></tr></table></figure>
+
+<p>文件名里的mysql是我们起的配置名。表已经手动建过一次了,所以这里用never。把前面跑着的Java程序停掉,在项目目录的PowerShell里运行</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs powershell"><span class="hljs-variable">$env:WATER_DB_PASSWORD</span> = (<span class="hljs-built_in">Get-Credential</span> <span class="hljs-literal">-UserName</span> water_app <span class="hljs-literal">-Message</span> <span class="hljs-string">&#x27;输入数据库密码&#x27;</span>).GetNetworkCredential().Password<br>mvn spring<span class="hljs-literal">-boot</span>:run <span class="hljs-string">&quot;-Dspring-boot.run.profiles=mysql&quot;</span><br></code></pre></td></tr></table></figure>
+
+<p>这回再新增一条记录,先别删,把Java程序关掉,回到MySQL里查 <code>SELECT * FROM reading ORDER BY id DESC;</code>。能看到刚才加的那一条,再用相同配置重启Java也能查到。要是启动时忘了指定mysql,默认又连回H2,三条熟悉的数据就又回来了（先别急着怀疑数据库把数据吞了）。</p>
+<h2 id="十、数据量大了怎么查"><a href="#十、数据量大了怎么查" class="headerlink" title="十、数据量大了怎么查"></a>十、数据量大了怎么查</h2><blockquote>
+<p>前面三条数据闭着眼睛都找得到。假设每5秒测一次,一台设备一天就是17280条,十台设备连续测30天就是5184000条</p>
+</blockquote>
+<p>找A点最新的10条,最笨的办法是把五百多万条挨个看一遍,捡出A点的再按时间排。要是事先把同一个点的记录放在一起,每组里面按时间排好,就能直接找到A点那一段,从时间最新的一头往回拿。</p>
+<p>这就是这里用<strong>联合索引</strong>的原因。练习表的 <code>UNIQUE (station_id, ts)</code> 在MySQL里已经建了对应的唯一索引,没必要再照抄一份。用下面这句看看数据库打算怎么查</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs sql">EXPLAIN <span class="hljs-keyword">SELECT</span> id, ts, temp <span class="hljs-keyword">FROM</span> reading<br><span class="hljs-keyword">WHERE</span> station_id <span class="hljs-operator">=</span> <span class="hljs-number">1</span> <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> ts <span class="hljs-keyword">DESC</span> LIMIT <span class="hljs-number">10</span>;<br></code></pre></td></tr></table></figure>
+
+<p>先看 <code>key</code> 实际选了哪个索引,<code>rows</code> 估计要读多少行,<code>Extra</code> 里有没有 <code>Using filesort</code>（额外排序,不一定真的写磁盘）。小表只有三行,优化器觉得扫全表更划算也正常。想比较速度的话,拿接近实际规模的数据,保持查询条件相同再比。</p>
+<p>把条件改成 <code>WHERE ts &gt;= 1700000300000</code> 试试看。索引里先分点位再排时间,A的最新记录后面可能跟着B最早的那条,所以只给时间没法直接圈出一段连续的范围。这就是常说的<strong>最左前缀</strong>。回头看看ganpo的 <code>water.sql</code>,原项目就有这几行</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs sql">INDEX water_sample_ts (ts),<br>INDEX water_sample_point (point_key,device_id,ts),<br>INDEX water_sample_mission (mission_id,ts),<br>INDEX water_sample_name (point_name,ts)<br></code></pre></td></tr></table></figure>
+
+<p>全船按时间查、按任务查、按点位名查,用到的条件各不一样。每多建一个索引,下一次插入数据就多一份维护工作,所以先找出经常跑又慢的SQL,再决定加哪一个。</p>
+<h3 id="往下翻页时多出来一条怎么办"><a href="#往下翻页时多出来一条怎么办" class="headerlink" title="往下翻页时多出来一条怎么办"></a>往下翻页时多出来一条怎么办</h3><p>假设按时间从新到旧有 <strong>5、4、3、2、1</strong> 这五条记录。第一页用 <code>LIMIT 2 OFFSET 0</code> 查到5和4。刚翻页船又传来一条6,第二页 <code>LIMIT 2 OFFSET 2</code> 跳过6和5,查出来4和3,4怎么又来了？</p>
+<p>可以记下上一页末尾那条的时间和id,下一次只找排在它后面的记录。以下是给JdbcTemplate用的SQL,三个问号依次传上页末尾的ts、同一个ts和id</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> id, ts, temp <span class="hljs-keyword">FROM</span> reading<br><span class="hljs-keyword">WHERE</span> ts <span class="hljs-operator">&lt;</span> ? <span class="hljs-keyword">OR</span> (ts <span class="hljs-operator">=</span> ? <span class="hljs-keyword">AND</span> id <span class="hljs-operator">&lt;</span> ?)<br><span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> ts <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span> LIMIT <span class="hljs-number">2</span>;<br></code></pre></td></tr></table></figure>
+
+<p>这次新来的6排在前面,不会把4挤到下一页。不同点可能同时上报,只按时间翻页会漏掉同一毫秒的其他记录,所以又加了id。这个办法适合小程序一直往下滑看历史,要直接跳到第100页就没那么方便了。</p>
+<h2 id="十一、回到赣鄱水哨"><a href="#十一、回到赣鄱水哨" class="headerlink" title="十一、回到赣鄱水哨"></a>十一、回到赣鄱水哨</h2><blockquote>
+<p>练习项目用8080,下面开始看 <strong>ganpo原项目</strong>,它默认用8088,表名和接口地址也跟着换了</p>
+</blockquote>
+<h3 id="先从小程序里找一行代码"><a href="#先从小程序里找一行代码" class="headerlink" title="先从小程序里找一行代码"></a>先从小程序里找一行代码</h3><p>翻开 <code>miniprogram/pages/map/map.js</code>,地图页里有这么两行</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs js"><span class="hljs-keyword">const</span> [samples, boat] = <span class="hljs-keyword">await</span> <span class="hljs-title class_">Promise</span>.<span class="hljs-title function_">all</span>([<span class="hljs-title function_">request</span>(<span class="hljs-string">&#x27;/samples?limit=500&#x27;</span>), <span class="hljs-title function_">request</span>(<span class="hljs-string">&#x27;/boat&#x27;</span>)])<br><span class="hljs-keyword">const</span> points = <span class="hljs-title function_">latest</span>(samples)<br></code></pre></td></tr></table></figure>
+
+<p>船的事先放一边（这期暂时用不上它）,单独把查水质的这部分拎出来看一下</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs js"><span class="hljs-title function_">request</span>(<span class="hljs-string">&#x27;/samples?limit=500&#x27;</span>)<br></code></pre></td></tr></table></figure>
+
+<p>上期学Java的时候,调用一个方法直接在括号里填参数就行了。现在小程序里写的是 JavaScript,要调用的查询方法却在另一台电脑上跑着,这个 <strong>500</strong> 怎么传过去呢？</p>
+<p>把请求地址补全,假设后端就在自己电脑上跑,用项目默认的端口,在电脑浏览器地址栏输入↓</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">http://localhost:8088/api/samples?limit=500<br></code></pre></td></tr></table></figure>
+
+<p>这里的 <code>localhost</code> 指自己的电脑,<code>8088</code> 是端口号,<code>/api/samples</code> 是接口路径。问号后面的 <code>limit=500</code> 就是我们传过去的参数,表示<strong>最多查500条采样记录</strong>。<br>（要是拿手机输这个地址,<code>localhost</code> 指的可就是手机自己了）</p>
+<h3 id="Java怎么知道该运行哪个方法"><a href="#Java怎么知道该运行哪个方法" class="headerlink" title="Java怎么知道该运行哪个方法"></a>Java怎么知道该运行哪个方法</h3><blockquote>
+<p>在项目里搜一下 <code>/samples</code>,找到 <strong>WaterController.java</strong><br>下面只留查询用到的部分,构造方法等先省略了</p>
+</blockquote>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-meta">@RestController</span><br><span class="hljs-meta">@RequestMapping(&quot;/api&quot;)</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">WaterController</span> &#123;<br>    <span class="hljs-meta">@GetMapping(&quot;/samples&quot;)</span><br>    <span class="hljs-type">List</span>&lt;?&gt; <span class="hljs-title function_">samples</span><span class="hljs-params">(<span class="hljs-meta">@RequestParam(defaultValue=&quot;2000&quot;)</span> <span class="hljs-type">int</span> limit,</span><br><span class="hljs-params">                    <span class="hljs-meta">@RequestParam(required=false)</span> String pointName,</span><br><span class="hljs-params">                    <span class="hljs-meta">@RequestParam(required=false)</span> Long missionId,</span><br><span class="hljs-params">                    <span class="hljs-meta">@RequestParam(required=false)</span> Long since,</span><br><span class="hljs-params">                    <span class="hljs-meta">@RequestParam(required=false)</span> Long sampleId)</span> &#123;<br>        <span class="hljs-keyword">return</span> water.samples(limit, pointName, missionId, since, sampleId);<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<p>这一串带 <strong>@</strong> 的叫注解,先看两个带路径的</p>
+<ol>
+<li><code>@RequestMapping(&quot;/api&quot;)</code> 给这个类里的接口加上公共的前缀</li>
+<li><code>@GetMapping(&quot;/samples&quot;)</code> 让下面这个方法处理对应的 GET 请求（在浏览器地址栏输入网址回车,发的就是 GET 请求）</li>
+</ol>
+<p>两个拼起来刚好是 <strong>&#x2F;api&#x2F;samples</strong>。所以就算把方法名 <code>samples</code> 改成 <code>chashuizhi</code>,只要上面的路径没改,浏览器里输的地址还是一样的。</p>
+<p>那500去哪了？看第一行参数</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-meta">@RequestParam(defaultValue=&quot;2000&quot;)</span> <span class="hljs-type">int</span> limit<br></code></pre></td></tr></table></figure>
+
+<p>Spring 帮我们把网址里跟在 <code>limit=</code> 后面的字符转成了整数。后面四个参数都写了 <code>required=false</code>,这次没填,所以传给下一步的值相当于↓</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">return</span> water.samples(<span class="hljs-number">500</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);<br></code></pre></td></tr></table></figure>
+
+<p>顺带提一下上期学的基本数据类型,<code>long</code> 不能接收 <code>null</code>,这里允许不填的任务编号用的是大写开头的 <strong>Long</strong>。</p>
+<h3 id="把500改成0试一下"><a href="#把500改成0试一下" class="headerlink" title="把500改成0试一下"></a>把500改成0试一下</h3><blockquote>
+<p>不填 <code>limit</code> 的话会用默认值2000,那填个0会怎么样？</p>
+</blockquote>
+<p>点进刚才的 <code>water.samples()</code>,在 <strong>WaterService.java</strong> 里找到有五个参数的那个方法,第一句就给拦下来了</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">if</span> (limit &lt; <span class="hljs-number">1</span> || limit &gt; <span class="hljs-number">10000</span>)<br>    <span class="hljs-keyword">throw</span> bad(<span class="hljs-string">&quot;查询条数应在 1 到 10000 之间&quot;</span>);<br></code></pre></td></tr></table></figure>
+
+<p>上期的 <strong>||</strong> 又用上了,左右两边只要有一个成立就抛出异常,后面查数据库的代码也就不往下跑了。</p>
+<p>这里可以自己换几个参数试一下</p>
+<table>
+<thead>
+<tr>
+<th>地址</th>
+<th>运行到哪一步</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/api/samples</code></td>
+<td>用默认值2000去查</td>
+</tr>
+<tr>
+<td><code>/api/samples?limit=2</code></td>
+<td>最多查两条</td>
+</tr>
+<tr>
+<td><code>/api/samples?limit=0</code></td>
+<td>0能转成整数,进了方法才被上面的if拦住</td>
+</tr>
+<tr>
+<td><code>/api/samples?limit=abc</code></td>
+<td>abc转不成整数,连Controller里的查询方法都进不去</td>
+</tr>
+</tbody></table>
+<p>要是在IDEA里给 <code>return water.samples(...)</code> 那一行打个断点,后面两种情况就很好区分了。</p>
+<h3 id="查两条数据出来看看"><a href="#查两条数据出来看看" class="headerlink" title="查两条数据出来看看"></a>查两条数据出来看看</h3><blockquote>
+<p>这次把条数改成2,顺便加个条件,只看A点的水质<br><code>/api/samples?limit=2&amp;pointName=A</code>（两个参数中间用 <strong>&amp;</strong> 隔开）</p>
+</blockquote>
+<p>把其他几个用不到的判断暂时去掉,剩下的查询代码如下</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">String</span> <span class="hljs-variable">sql</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;SELECT * FROM water_sample WHERE 1=1&quot;</span>;<br><span class="hljs-type">var</span> <span class="hljs-variable">args</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;Object&gt;();<br><span class="hljs-keyword">if</span> (pointName != <span class="hljs-literal">null</span> &amp;&amp; !pointName.isBlank()) &#123;<br>    sql += <span class="hljs-string">&quot; AND point_name=?&quot;</span>;<br>    args.add(pointName);<br>&#125;<br>args.add(limit);<br><span class="hljs-keyword">return</span> store.rows(sql + <span class="hljs-string">&quot; ORDER BY ts DESC,id DESC LIMIT ?&quot;</span>, args.toArray());<br></code></pre></td></tr></table></figure>
+
+<p>第一次看这句 <code>WHERE 1=1</code> 还挺奇怪的,1肯定等于1啊,这有啥好判断的？</p>
+<p>试着把它删了,再把后面的字符串拼上去就知道了</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> water_sample <span class="hljs-keyword">AND</span> point_name<span class="hljs-operator">=</span>?<br></code></pre></td></tr></table></figure>
+
+<p>直接蹦出来一个 <strong>AND</strong>,前面的 <strong>WHERE</strong> 没了。先写个永远成立的条件,后面不管选填哪几个参数,都可以直接往后接 <code>AND</code>,省得每次还要判断谁排第一个。</p>
+<p>这里的两个问号也是有先后顺序的,<code>args.add(pointName)</code> 先放进去一个A,<code>args.add(limit)</code> 再放进去一个2。虽说网址里先写的limit,实际绑定参数还得看 <strong>SQL里问号出现的顺序</strong>。</p>
+<p>为了方便看效果,自己造三条数据（时间这里只写时分,两条A的经纬度相同）</p>
+<table>
+<thead>
+<tr>
+<th>id</th>
+<th>point_name</th>
+<th>ts</th>
+<th>水温</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>B</td>
+<td>09点00分</td>
+<td>18℃</td>
+</tr>
+<tr>
+<td>2</td>
+<td>A</td>
+<td>09点05分</td>
+<td>20℃</td>
+</tr>
+<tr>
+<td>3</td>
+<td>A</td>
+<td>09点10分</td>
+<td>21℃</td>
+</tr>
+</tbody></table>
+<p><code>ORDER BY ts DESC,id DESC</code> 先按采样时间从新到旧排,时间一样再把id大的排前面。最后 <code>LIMIT 2</code> 取前两条。</p>
+<p>查完以后 <strong>WaterStore.java</strong> 里还有这么一句</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java">row.put(JdbcUtils.convertUnderscoreNameToPropertyName(label), JdbcUtils.getResultSetValue(rs, i));<br></code></pre></td></tr></table></figure>
+
+<p>这也就解释了为什么数据库里叫 <code>point_name</code>,到了小程序里就写成了 <code>pointName</code>。每行数据放进一个 <strong>Map</strong>,再用一个 <strong>List</strong> 把这些行装起来。前面类上写了 <code>@RestController</code>,这里 Spring 会把返回的列表转成 JSON 发给小程序。</p>
+<p>按上面三条数据,返回效果如下（只留三个字段）↓</p>
+<figure class="highlight json"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs json"><span class="hljs-punctuation">[</span><br>    <span class="hljs-punctuation">&#123;</span><span class="hljs-attr">&quot;id&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-number">3</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">&quot;pointName&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;A&quot;</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">&quot;temp&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-number">21</span><span class="hljs-punctuation">&#125;</span><span class="hljs-punctuation">,</span><br>    <span class="hljs-punctuation">&#123;</span><span class="hljs-attr">&quot;id&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-number">2</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">&quot;pointName&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;A&quot;</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">&quot;temp&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-number">20</span><span class="hljs-punctuation">&#125;</span><br><span class="hljs-punctuation">]</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="查了两条-怎么地图上只有一个点"><a href="#查了两条-怎么地图上只有一个点" class="headerlink" title="查了两条,怎么地图上只有一个点"></a>查了两条,怎么地图上只有一个点</h3><blockquote>
+<p>现在把 <code>&amp;pointName=A</code> 去掉,让A和B都参与查询<br>猜一下 <code>limit=2</code> 能不能把B点也显示出来？</p>
+</blockquote>
+<p>结果还是上面那两条,A点自己就把两个名额占完了（可怜的B点）。</p>
+<p>再回头看开头那句 <code>const points = latest(samples)</code>,在 <code>miniprogram/lib/water.js</code> 里找到这个函数</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs js"><span class="hljs-keyword">function</span> <span class="hljs-title function_">latest</span>(<span class="hljs-params">rows, limit = <span class="hljs-number">60</span></span>) &#123;<br>    <span class="hljs-keyword">const</span> points = [], seen = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Set</span>()<br>    <span class="hljs-keyword">for</span> (<span class="hljs-keyword">const</span> row <span class="hljs-keyword">of</span> rows) &#123;<br>        <span class="hljs-keyword">const</span> p = <span class="hljs-title function_">card</span>(row)<br>        <span class="hljs-keyword">if</span> (seen.<span class="hljs-title function_">has</span>(p.<span class="hljs-property">key</span>)) <span class="hljs-keyword">continue</span><br>        points.<span class="hljs-title function_">push</span>(p)<br>        seen.<span class="hljs-title function_">add</span>(p.<span class="hljs-property">key</span>)<br>        <span class="hljs-keyword">if</span> (points.<span class="hljs-property">length</span> === limit) <span class="hljs-keyword">break</span><br>    &#125;<br>    <span class="hljs-keyword">return</span> points<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<p>这里用点位名和保留四位小数的经纬度拼成一个 <code>key</code>。第一次碰到A就记下来,第二次又碰到同一个A,<code>continue</code> 直接跳过。后端已经把最新的排在最前面了,所以留下来的刚好是21℃那条。</p>
+<p>用这三条模拟数据跑一下,只打印留下来的id,运行效果↓</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs text">查前2条    [ 3 ]<br>查前3条    [ 3, 1 ]<br></code></pre></td></tr></table></figure>
+
+<p>同样叫 <strong>limit</strong>,开头那个500管的是后端最多查多少条采样记录,这里的60管的是小程序最多留下多少个不同的点位。假如最近500条全是A点测的,把60改成600也找不到B点,毕竟B的数据压根就没传过来。</p>
+<h3 id="如果一定要每个点都有最新一条呢"><a href="#如果一定要每个点都有最新一条呢" class="headerlink" title="如果一定要每个点都有最新一条呢"></a>如果一定要每个点都有最新一条呢</h3><p>可以换个思路,让数据库按点位分组,每组先排好名次,最后只拿第一名。拿前面的练习表在MySQL 8里试一下</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> station_id, id, ts, temp<br><span class="hljs-keyword">FROM</span> (<br>    <span class="hljs-keyword">SELECT</span> station_id, id, ts, temp,<br>           <span class="hljs-built_in">ROW_NUMBER</span>() <span class="hljs-keyword">OVER</span> (<br>               <span class="hljs-keyword">PARTITION</span> <span class="hljs-keyword">BY</span> station_id <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> ts <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span><br>           ) <span class="hljs-keyword">AS</span> rn<br>    <span class="hljs-keyword">FROM</span> reading<br>) ranked<br><span class="hljs-keyword">WHERE</span> rn <span class="hljs-operator">=</span> <span class="hljs-number">1</span><br><span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> station_id;<br></code></pre></td></tr></table></figure>
+
+<p>先单独执行中间那层SELECT,会发现A点两条的rn分别是1和2,B点又是从1开始。外面筛完剩A点的21℃和B点的18℃。C点没有记录,要显示C就得像前面一样从station出发做LEFT JOIN,把 <code>rn=1</code> 写进ON里,否则WHERE又把补出来的NULL筛掉了。</p>
+<p>练习里点位用固定编号,原项目地图用名字加经纬度。真正换接口前还得先把“怎么算同一个点”定下来。全量排名也可能比只读500条慢,可以再用EXPLAIN比较一下。</p>
+<h3 id="船断网重发了怎么办"><a href="#船断网重发了怎么办" class="headerlink" title="船断网重发了怎么办"></a>船断网重发了怎么办</h3><p>在ganpo的 <strong>WaterService.ingest</strong> 里还能看到一段查询</p>
+<figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> s.<span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> water_packet p <span class="hljs-keyword">JOIN</span> water_sample s <span class="hljs-keyword">ON</span> p.sample_id<span class="hljs-operator">=</span>s.id<br><span class="hljs-keyword">WHERE</span> p.device_id<span class="hljs-operator">=</span>? <span class="hljs-keyword">AND</span> p.ts<span class="hljs-operator">=</span>?<br></code></pre></td></tr></table></figure>
+
+<p>设备把同一包数据发了两次,第二次先用设备编号和时间去找之前那条记录。这里的JOIN跟前面用编号找点位名是一个道理。这种重复请求不会反复新增同一份数据的效果就叫<strong>幂等</strong>。单独一句“先查再插”遇到并发还是可能两边都查不到,所以读原项目时还得一起看方法上的事务、查询前的 <code>store.lock()</code> 和建表时的约束。</p>
+<h2 id="十二、写完以后怎么知道改没改坏"><a href="#十二、写完以后怎么知道改没改坏" class="headerlink" title="十二、写完以后怎么知道改没改坏"></a>十二、写完以后怎么知道改没改坏</h2><blockquote>
+<p>前面手动点了那么多次,以后改一行代码就从头点一遍,估计还没测完人就先懒了</p>
+</blockquote>
+<p>配套项目里打开 <strong>WaterTest.java</strong>,其中一段如下</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-meta">@Test</span> <span class="hljs-type">void</span> <span class="hljs-title function_">rollback</span><span class="hljs-params">()</span> &#123;<br>    assertThrows(ResponseStatusException.class, () -&gt;<br>        service.addPair(<span class="hljs-number">2</span>, <span class="hljs-number">1699999700000L</span>, BigDecimal.ONE, BigDecimal.TEN));<br>    assertEquals(<span class="hljs-number">1</span>, service.list(<span class="hljs-number">2</span>, <span class="hljs-number">10</span>).size());<br>&#125;<br></code></pre></td></tr></table></figure>
+
+<p>第一句断言第二次插入确实报了错,第二句断言B点还只有原来的那条。只测第一句的话,哪怕第一条已经写进去了也发现不了。可以试着暂时注释掉Service上面的 <code>@Transactional</code>,看第二句会不会报预期1实际2,试完记得改回来。</p>
+<p>在项目目录下运行</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">mvn test<br></code></pre></td></tr></table></figure>
+
+<p>本次在H2内存库的运行结果↓</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs text">Tests run: 2, Failures: 0, Errors: 0, Skipped: 0<br>BUILD SUCCESS<br></code></pre></td></tr></table></figure>
+
+<p>另一个测试用MockMvc模拟HTTP请求,从发一个GET到新增、重复新增、修改、拿旧版本再改一次、删除都走了一遍。MySQL的执行计划和两个窗口的隔离级别实验要另外在MySQL里做,H2开了MySQL模式也不能拿来代替这两项实验。</p>
+<h3 id="打包运行"><a href="#打包运行" class="headerlink" title="打包运行"></a>打包运行</h3><p>先停掉IDEA里跑着的程序,免得两个程序抢8080端口。再打开cmd输入</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs text">mvn package<br>java -jar target/water-lab-1.0.0.jar<br></code></pre></td></tr></table></figure>
+
+<p>这时候再访问 <code>http://localhost:8080/hello</code>,不用开IDEA一样能看到“你好，王工”。默认还是内存库,想用之前的MySQL配置就在设过密码环境变量的窗口里给启动命令末尾加上 <code>--spring.profiles.active=mysql</code>。</p>
+<p>练习项目只监听本机,写接口时也省掉了登录和权限判断。对照ganpo的 <code>WaterController.manual</code> 就能看到,手动录入还要先执行 <code>Auth.require(&quot;ADMIN&quot;, &quot;PATROL&quot;)</code>。页面上藏个删除按钮可管不住刚才那几行PowerShell,谁能增删改得由后端检查。</p>
+<h1 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h1><p>回到最开始的问题,A点先测了20℃,又测了21℃,历史记录要两条,地图只要一条。写到最后发现,这个需求里最容易写错的居然是“最新”两个字。<strong>所有点里最新的两条</strong>和<strong>每个点各自最新的一条</strong>,拿A、B两个点测三次就能看出区别。</p>
+<p>最后给自己留个小练习,给C点补测一次0℃,再查一遍第四节的平均水温。要是页面还显示“暂无数据”,先看数据库里存的是NULL还是0,再看看前端有没有写 <code>temp || &#39;暂无数据&#39;</code>。JavaScript里0也会被当成假值,这时候换成 <code>temp ?? &#39;暂无数据&#39;</code> 就能把0留下来了。</p>
+<p>上期欠的集合框架这次算先还了点利息,至于HEXO美化那篇……等我把这个坑填完再说吧。</p>
+<div id="paginator"></div></div><div id="post-footer"><div id="pages" style="justify-content: flex-end"><div class="footer-link" style="width: 50%;right:1px;border-left:1px #fe2 solid"><a href="/2026/12/11/Java%E5%AD%A6%E4%B9%A0-1/">Java学习-1 上一篇 →</a></div></div></div></div><div class="bottom-btn"><div><a class="i-top" id="to-top" onClick="scrolls.scrolltop();" title="回到顶部" style="opacity: 0; display: none;">∧ </a><a class="i-index" id="to-index" href="#toc-div" title="文章目录">≡</a><a class="i-color" id="color-mode" onClick="colorMode.change()" title="切换主题"></a><a onclick="BgmControl()"><svg id="bgm-control" viewBox="0 0 30 34" fill="#18d1ff" style="width: 24px; transition: transform .3s;margin-top: 4px"><path d="M25.998 23.422V11.29h3.999v12.132h-3.999zM19.497 6.234h4.001v22.243h-4.001V6.234zM12.998.867h4v32.978h-4V.867zm-6.5 5.367h4.001v22.243H6.498V6.234zm-6.5 5.056h4v12.132h-4V11.29z"></path></svg><audio id="bgm" src="/audio/bgm.mp3" autoplay loop crossorigin="anonymous"> </audio></a></div></div></article><aside><div id="about"><a href="/" id="logo"><img src="/img/tx.jpg" alt="Logo" style="margin:0;border-radius:0;"></a><h1 id="Dr"><a href="/">hongchen</a></h1><div id="description"><p>Dr.夜雨声烦</p></div><div id="social-links"><a class="social" target="_blank" rel="noopener" href="https://github.com/hongchen806"><i class="fab fa-github" alt="GitHub"></i></a><a class="social" href="mailto:3149277574@qq.com"><i class="fa fa-envelope" alt="E-Mail"></i></a><a class="social" target="_blank" rel="noopener" href="https://space.bilibili.com/457231620?spm_id_from=333.1007.0.0"><i class="fa-brands fa-bilibili" alt="BiliBili"></i></a></div></div><div id="aside-block"><div id="toc-div"><h1>目录</h1><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Java%E5%90%8E%E7%AB%AF%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E5%AE%9E%E6%88%98%EF%BC%9A%E8%87%AA%E5%B7%B1%E5%86%99%E4%B8%AA%E6%B0%B4%E8%B4%A8%E7%9B%91%E6%B5%8B%E7%B3%BB%E7%BB%9F"><span class="toc-number">1.</span> <span class="toc-text">Java后端从入门到实战：自己写个水质监测系统</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%85%88%E6%8A%8AJava%E8%B7%91%E8%B5%B7%E6%9D%A5"><span class="toc-number">1.1.</span> <span class="toc-text">一、先把Java跑起来</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E4%B8%AA%E6%8E%A5%E5%8F%A3%E8%BF%98%E6%98%AFHelloWorld"><span class="toc-number">1.1.1.</span> <span class="toc-text">第一个接口还是HelloWorld</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A1%BA%E5%B8%A6%E6%8A%8AHTTP%E6%8B%86%E4%B8%80%E4%B8%8B"><span class="toc-number">1.1.2.</span> <span class="toc-text">顺带把HTTP拆一下</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%95%B0%E6%8D%AE%E5%88%B0%E5%BA%95%E5%AD%98%E5%9C%A8%E5%93%AA"><span class="toc-number">1.2.</span> <span class="toc-text">二、数据到底存在哪</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BB%8E%E5%BB%BA%E8%A1%A8%E5%BC%80%E5%A7%8B"><span class="toc-number">1.3.</span> <span class="toc-text">三、数据库从建表开始</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E5%BB%BA%E8%A1%A8"><span class="toc-number">1.3.1.</span> <span class="toc-text">1.建表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%BE%80%E9%87%8C%E9%9D%A2%E5%8A%A0%E5%87%A0%E6%9D%A1%E6%95%B0%E6%8D%AE"><span class="toc-number">1.3.2.</span> <span class="toc-text">2.往里面加几条数据</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E6%9F%A5%E3%80%81%E6%94%B9%E3%80%81%E5%88%A0"><span class="toc-number">1.3.3.</span> <span class="toc-text">3.查、改、删</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E4%B8%A4%E5%BC%A0%E8%A1%A8%E6%80%8E%E4%B9%88%E4%B8%80%E8%B5%B7%E6%9F%A5"><span class="toc-number">1.4.</span> <span class="toc-text">四、两张表怎么一起查</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E6%8A%8ASQL%E6%8E%A5%E5%88%B0Java%E4%B8%8A"><span class="toc-number">1.5.</span> <span class="toc-text">五、把SQL接到Java上</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E5%89%8D%E7%AB%AF%E6%80%8E%E4%B9%88%E8%B0%83%E7%94%A8%E8%BF%99%E5%9B%9B%E4%B8%AA%E6%96%B9%E6%B3%95"><span class="toc-number">1.6.</span> <span class="toc-text">六、前端怎么调用这四个方法</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%87%AA%E5%B7%B1%E5%8F%91%E5%87%A0%E6%AC%A1%E8%AF%B7%E6%B1%82%E8%AF%95%E4%B8%80%E4%B8%8B"><span class="toc-number">1.6.1.</span> <span class="toc-text">自己发几次请求试一下</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E4%B8%A4%E4%B8%AA%E4%BA%BA%E5%90%8C%E6%97%B6%E6%94%B9%E4%B8%80%E6%9D%A1%E8%AE%B0%E5%BD%95%E4%BC%9A%E6%80%8E%E6%A0%B7"><span class="toc-number">1.7.</span> <span class="toc-text">七、两个人同时改一条记录会怎样</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E4%B8%80%E6%AC%A1%E8%A6%81%E5%AD%98%E4%B8%A4%E6%9D%A1-%E5%8F%AA%E5%AD%98%E8%BF%9B%E5%8E%BB%E4%B8%80%E6%9D%A1%E6%80%8E%E4%B9%88%E5%8A%9E"><span class="toc-number">1.8.</span> <span class="toc-text">八、一次要存两条,只存进去一条怎么办</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%87%AA%E5%B7%B1%E5%BC%80%E4%B8%A4%E4%B8%AA%E7%AA%97%E5%8F%A3%E7%9C%8B%E7%9C%8B%E9%9A%94%E7%A6%BB%E6%80%A7"><span class="toc-number">1.8.1.</span> <span class="toc-text">自己开两个窗口看看隔离性</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%9D%E3%80%81%E6%8D%A2%E6%88%90MySQL-%E8%AE%A9%E6%95%B0%E6%8D%AE%E7%95%99%E4%B8%8B%E6%9D%A5"><span class="toc-number">1.9.</span> <span class="toc-text">九、换成MySQL,让数据留下来</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E3%80%81%E6%95%B0%E6%8D%AE%E9%87%8F%E5%A4%A7%E4%BA%86%E6%80%8E%E4%B9%88%E6%9F%A5"><span class="toc-number">1.10.</span> <span class="toc-text">十、数据量大了怎么查</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BE%80%E4%B8%8B%E7%BF%BB%E9%A1%B5%E6%97%B6%E5%A4%9A%E5%87%BA%E6%9D%A5%E4%B8%80%E6%9D%A1%E6%80%8E%E4%B9%88%E5%8A%9E"><span class="toc-number">1.10.1.</span> <span class="toc-text">往下翻页时多出来一条怎么办</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%B8%80%E3%80%81%E5%9B%9E%E5%88%B0%E8%B5%A3%E9%84%B1%E6%B0%B4%E5%93%A8"><span class="toc-number">1.11.</span> <span class="toc-text">十一、回到赣鄱水哨</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%88%E4%BB%8E%E5%B0%8F%E7%A8%8B%E5%BA%8F%E9%87%8C%E6%89%BE%E4%B8%80%E8%A1%8C%E4%BB%A3%E7%A0%81"><span class="toc-number">1.11.1.</span> <span class="toc-text">先从小程序里找一行代码</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Java%E6%80%8E%E4%B9%88%E7%9F%A5%E9%81%93%E8%AF%A5%E8%BF%90%E8%A1%8C%E5%93%AA%E4%B8%AA%E6%96%B9%E6%B3%95"><span class="toc-number">1.11.2.</span> <span class="toc-text">Java怎么知道该运行哪个方法</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8A%8A500%E6%94%B9%E6%88%900%E8%AF%95%E4%B8%80%E4%B8%8B"><span class="toc-number">1.11.3.</span> <span class="toc-text">把500改成0试一下</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E4%B8%A4%E6%9D%A1%E6%95%B0%E6%8D%AE%E5%87%BA%E6%9D%A5%E7%9C%8B%E7%9C%8B"><span class="toc-number">1.11.4.</span> <span class="toc-text">查两条数据出来看看</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E4%BA%86%E4%B8%A4%E6%9D%A1-%E6%80%8E%E4%B9%88%E5%9C%B0%E5%9B%BE%E4%B8%8A%E5%8F%AA%E6%9C%89%E4%B8%80%E4%B8%AA%E7%82%B9"><span class="toc-number">1.11.5.</span> <span class="toc-text">查了两条,怎么地图上只有一个点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A6%82%E6%9E%9C%E4%B8%80%E5%AE%9A%E8%A6%81%E6%AF%8F%E4%B8%AA%E7%82%B9%E9%83%BD%E6%9C%89%E6%9C%80%E6%96%B0%E4%B8%80%E6%9D%A1%E5%91%A2"><span class="toc-number">1.11.6.</span> <span class="toc-text">如果一定要每个点都有最新一条呢</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%88%B9%E6%96%AD%E7%BD%91%E9%87%8D%E5%8F%91%E4%BA%86%E6%80%8E%E4%B9%88%E5%8A%9E"><span class="toc-number">1.11.7.</span> <span class="toc-text">船断网重发了怎么办</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%BA%8C%E3%80%81%E5%86%99%E5%AE%8C%E4%BB%A5%E5%90%8E%E6%80%8E%E4%B9%88%E7%9F%A5%E9%81%93%E6%94%B9%E6%B2%A1%E6%94%B9%E5%9D%8F"><span class="toc-number">1.12.</span> <span class="toc-text">十二、写完以后怎么知道改没改坏</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%89%93%E5%8C%85%E8%BF%90%E8%A1%8C"><span class="toc-number">1.12.1.</span> <span class="toc-text">打包运行</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%BB%93%E8%AF%AD"><span class="toc-number">2.</span> <span class="toc-text">结语</span></a></li></ol></div></div><footer><nobr>构建自 <a target="_blank" rel="noopener" href="http://hexo.io">Hexo</a></nobr><wbr><nobr> 使用主题 <a target="_blank" rel="noopener" href="https://github.com/Yue-plus/hexo-theme-arknights">Arknights</a></nobr><wbr><nobr> 主题作者 <a target="_blank" rel="noopener" href="https://github.com/Yue-plus">Yue_plus</a></nobr><wbr><nobr> 构建时间<script>const buildTime = new Date("2026-12-26T20:43:06.449Z");
+document.write(' ' + buildTime.toLocaleString());</script></nobr></footer></aside></main><canvas id="canvas-dust"></canvas><script defer src="/js/right-menu.js"></script></body></html>
